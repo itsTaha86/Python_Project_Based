@@ -10,7 +10,7 @@ class MainApp(App):
         main_layout = BoxLayout(orientation="vertical")
         left_layout = AnchorLayout(anchor_x='left', anchor_y='top')
         right_layout = AnchorLayout(anchor_x='right', anchor_y='top')
-        right_box_layout = BoxLayout(orientation="horizontal")
+        right_box_layout = BoxLayout(orientation="vertical", padding=10)
 
         cities = [
             "Tehran", "Isfahan", "Mashhad", "Tabriz", "Yazd", "BandarAbbas",
